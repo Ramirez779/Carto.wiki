@@ -8,6 +8,6 @@
 ---
 
 ### Análisis Lógico
-* [[Analisis_lógico -Home Screen|Análisis: Home]]
-* [[Analisis_lógico -Login Screen|Análisis: Login]]
-* [[Analisis_lógico -Register Screen|Análisis: Register]]
+* [[Analisis-Home|Análisis: Home]]
+* [[Analisis-Login|Análisis: Login]]
+* [[Analisis-Register|Análisis: Register]]
