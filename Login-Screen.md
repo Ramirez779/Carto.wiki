@@ -1,4 +1,4 @@
-# LoginScreen (Inicio de Sesión)
+# Login Screen (Inicio de Sesión)
 
 La clase `LoginScreen` es el punto de entrada principal para la autenticación de usuarios. Está diseñada siguiendo principios modernos de **UX/UI** para garantizar una experiencia fluida, segura y visualmente atractiva.
 
