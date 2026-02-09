@@ -9,5 +9,5 @@
 
 ### Análisis Lógico
 * [[Analisis Home|Análisis: Home]]
-* [[Analisis-Login|Análisis: Login]]
-* [[Analisis-Register|Análisis: Register]]
+* [[Analisis Login|Análisis: Login]]
+* [[Analisis Register|Análisis: Register]]
